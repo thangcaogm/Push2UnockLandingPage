@@ -161,6 +161,8 @@ def validate(site, posts):
                 if rel == key:
                     fail(f"{where}: a post cannot list itself as related")
             whole = json.dumps(post, ensure_ascii=False)
+            if re.search(r"(?i)\d+[- ]day free trial", whole):
+                fail(f"{where}: the app has no free trial; remove the trial claim")
             if "replock" in whole.lower():
                 fail(f"{where}: the code name must never appear; write Push2Unlock")
             if lang == default:
