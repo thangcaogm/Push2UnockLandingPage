@@ -1,6 +1,6 @@
 # Push2Unlock
 
-> Push2Unlock is an iPhone app (iOS 17+) that blocks the apps you choose and unlocks them only after real push-ups, squats or sit-ups, counted on-device by the camera. A finished set gives a timed unlock of 15, 30, 60 or 120 minutes, then the apps lock again. No account, no video saved or uploaded. Paid: a yearly or monthly subscription, or a one-time Lifetime purchase. No free trial.
+> Push2Unlock is an iPhone app (iOS 17+) that blocks the apps you choose and unlocks them only after real push-ups, squats or sit-ups, counted on-device by the camera. A finished set gives a timed unlock of 15, 30, 60 or 120 minutes, then the apps lock again. No account, no video saved or uploaded. Paid: a yearly or monthly subscription, or a one-time Lifetime purchase.
 
 ## Core pages
 
