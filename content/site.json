@@ -1,8 +1,8 @@
 {
   "base_url": "https://push2unlock.xboostapp.io",
   "app_id": "6779601187",
-  "app_store_url": "https://apps.apple.com/app/id6779601187",
-  "campaign_provider_token": "",
+  "app_store_url": "https://apps.apple.com/app/apple-store/id6779601187",
+  "campaign_provider_token": "128789597",
   "default_lang": "en",
   "llms_summary": "Push2Unlock is an iPhone app (iOS 17+) that blocks the apps you choose and unlocks them only after real push-ups, squats or sit-ups, counted on-device by the camera. A finished set gives a timed unlock of 15, 30, 60 or 120 minutes, then the apps lock again. No account, no video saved or uploaded. Paid subscription with a free trial on the yearly plan.",
   "languages": {

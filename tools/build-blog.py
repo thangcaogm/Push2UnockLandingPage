@@ -112,7 +112,13 @@ def validate(site, posts):
     default = site["default_lang"]
     seen_slugs = {}
     seen_titles = {}
+    seen_campaigns = {}
     for key, versions in posts.items():
+        # App Store campaign tokens are cut at 40 characters; two posts must not share one.
+        for lang in versions:
+            token = campaign_token(lang, key)
+            if seen_campaigns.setdefault(token, key) != key:
+                fail(f"content/blog/{key}: campaign token '{token}' is also used by {seen_campaigns[token]}; pick a shorter key")
         if default not in versions:
             fail(f"content/blog/{key}: the {default} version is required (it is the x-default page)")
         for lang, post in versions.items():
@@ -182,12 +188,17 @@ def absolute(site, path):
     return site["base_url"] + path
 
 
+def campaign_token(lang, name):
+    """Campaign name shown in App Store Connect, for example blog_en_screen-time-ignore-limit."""
+    return f"blog_{lang}_{name}"[:40]
+
+
 def appstore_url(site, campaign):
     """App Store link. A campaign token is added only when the provider token is configured."""
     url = site["app_store_url"]
     provider = site.get("campaign_provider_token")
     if provider:
-        url += f"?pt={provider}&ct={campaign[:40]}&mt=8"
+        url += f"?pt={provider}&ct={campaign}&mt=8"
     return url
 
 
@@ -204,7 +215,7 @@ def resolve_tokens(site, posts, post, text):
             return blog_path(site, post["lang"])
         if kind == "home":
             return "/"
-        return esc(appstore_url(site, f"blog_{post['lang']}_{post['key']}"))
+        return esc(appstore_url(site, campaign_token(post["lang"], post["key"])))
 
     out = TOKEN_RE.sub(swap, text)
     if "{{" in out:
@@ -346,7 +357,7 @@ def render_post(site, posts, post):
     lang = post["lang"]
     strings = site["languages"][lang]["strings"]
     path = post_path(site, post)
-    campaign = f"blog_{lang}_{post['key']}"
+    campaign = campaign_token(lang, post["key"])
     versions = posts[post["key"]]
     alternates = {code: post_path(site, versions[code]) for code in site["languages"] if code in versions}
 
@@ -433,7 +444,7 @@ def render_index(site, posts, lang):
                      "name": item["h1"]} for pos, item in enumerate(listed, 1)]}}]
     return path, listed, page(site, lang, title=strings["blog_title"], description=strings["blog_description"],
                               path=path, alternates=alternates, main=main, schemas=schemas,
-                              og_type="website", campaign=f"blog_{lang}_index")
+                              og_type="website", campaign=campaign_token(lang, "index"))
 
 
 # ---------- site files ----------
