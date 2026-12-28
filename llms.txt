@@ -1,0 +1,51 @@
+# Push2Unlock
+
+> Push2Unlock is an iPhone app (iOS 17+) that blocks the apps you choose and unlocks them only after real push-ups, squats or sit-ups, counted on-device by the camera. A finished set gives a timed unlock of 15, 30, 60 or 120 minutes, then the apps lock again. No account, no video saved or uploaded. Paid subscription with a free trial on the yearly plan.
+
+## Core pages
+
+- [Push2Unlock](https://push2unlock.xboostapp.io/): what the app does, how it works, privacy and pricing
+- [Help & Support](https://push2unlock.xboostapp.io/help.html): setup, permissions, rep counting, subscriptions
+- [Privacy Policy](https://push2unlock.xboostapp.io/privacy.html)
+- [Terms of Service](https://push2unlock.xboostapp.io/terms.html)
+
+## Guides
+
+- [How to Block Apps During Work Hours on iPhone](https://push2unlock.xboostapp.io/blog/block-apps-during-work-hours-iphone/): Block distracting apps on your iPhone during work hours with a weekday schedule. Steps for iOS 27 and iOS 26, and what to do when you keep overriding it.
+- [How to Block Apps on iPhone: 4 Ways, Ranked by Strength](https://push2unlock.xboostapp.io/blog/block-apps-on-iphone/): Block apps on iPhone with a time allowance, a Screen Time schedule, a passcode, or a blocker that makes you earn the unlock. Steps for iOS 27 and earlier.
+- [Push-Ups to Unlock Apps: How These iPhone Apps Work and What to Check](https://push2unlock.xboostapp.io/blog/push-ups-to-unlock-apps/): Apps that make you do push-ups for screen time block your apps and count reps with the camera. How they work, and 6 things to check before you pick one.
+- [Screen Time "Ignore Limit": How to Stop Tapping It](https://push2unlock.xboostapp.io/blog/screen-time-ignore-limit/): Your iPhone lets you tap Ignore Limit on your own Screen Time limits. Here is why, what Apple's settings can change, and how to make the limit cost something.
+- [How to Stop Doomscrolling at Night: A 4-Step Setup](https://push2unlock.xboostapp.io/blog/stop-doomscrolling-at-night/): Stop doomscrolling at night with a setup you do once: find the apps, schedule a lock for the evening, move the charger, and make the override cost effort.
+
+## Optional
+
+- [Apps sperren am iPhone zur Arbeitszeit: So geht's](https://push2unlock.xboostapp.io/de/blog/apps-sperren-iphone-zeit-arbeit/) (de)
+- [Apps sperren am iPhone: 4 Wege, nach Stärke sortiert](https://push2unlock.xboostapp.io/de/blog/apps-sperren-iphone-4-wege/) (de)
+- [Liegestütze, um Apps zu entsperren: So funktionieren diese iPhone-Apps und was du prüfen solltest](https://push2unlock.xboostapp.io/de/blog/liegestuetze-app-entsperren/) (de)
+- [Bildschirmzeit: „Limit ignorieren“ ausschalten und nicht mehr antippen](https://push2unlock.xboostapp.io/de/blog/bildschirmzeit-limit-ignorieren-ausschalten/) (de)
+- [Doomscrolling stoppen am Abend: Ein Aufbau in 4 Schritten](https://push2unlock.xboostapp.io/de/blog/doomscrolling-stoppen-abends/) (de)
+- [Bloquer une application iPhone selon l’horaire, pendant les heures de travail](https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-horaire-travail/) (fr)
+- [Bloquer une application sur iPhone : 4 méthodes, de la plus souple à la plus solide](https://push2unlock.xboostapp.io/fr/blog/bloquer-une-application-sur-iphone/) (fr)
+- [Application pompes pour débloquer les apps : comment ça marche et quoi vérifier](https://push2unlock.xboostapp.io/fr/blog/application-pompes-debloquer-apps/) (fr)
+- [Temps d’écran : « Ignorer la limite », comment arrêter d’y toucher](https://push2unlock.xboostapp.io/fr/blog/temps-ecran-ignorer-la-limite/) (fr)
+- [Comment arrêter de scroller le soir : une configuration en 4 étapes](https://push2unlock.xboostapp.io/fr/blog/arreter-de-scroller-le-soir/) (fr)
+- [Cómo bloquear aplicaciones en iPhone por tiempo durante el trabajo](https://push2unlock.xboostapp.io/es/blog/bloquear-aplicaciones-iphone-por-tiempo/) (es)
+- [Bloquear aplicaciones en iPhone: 4 formas, de menos a más firme](https://push2unlock.xboostapp.io/es/blog/bloquear-aplicaciones-en-iphone/) (es)
+- [App de flexiones para desbloquear apps: cómo funcionan y qué revisar](https://push2unlock.xboostapp.io/es/blog/app-flexiones-desbloquear-apps/) (es)
+- [Tiempo en pantalla “Ignorar límite”: cómo dejar de tocarlo](https://push2unlock.xboostapp.io/es/blog/tiempo-en-pantalla-ignorar-limite/) (es)
+- [Cómo dejar de hacer scroll en la noche: una guía en 4 pasos](https://push2unlock.xboostapp.io/es/blog/dejar-de-hacer-scroll-en-la-noche/) (es)
+- [Bloccare app iPhone a tempo durante l'orario di lavoro](https://push2unlock.xboostapp.io/it/blog/bloccare-app-iphone-a-tempo-lavoro/) (it)
+- [Bloccare app su iPhone: 4 modi, dal più debole al più forte](https://push2unlock.xboostapp.io/it/blog/bloccare-app-su-iphone-4-modi/) (it)
+- [App flessioni per sbloccare le app: come funzionano e cosa controllare](https://push2unlock.xboostapp.io/it/blog/app-flessioni-per-sbloccare-le-app/) (it)
+- [Tempo di utilizzo e “Ignora limite”: come smettere di toccarlo](https://push2unlock.xboostapp.io/it/blog/tempo-di-utilizzo-ignora-limite/) (it)
+- [Smettere di scrollare la sera: un metodo in 4 passi](https://push2unlock.xboostapp.io/it/blog/smettere-di-scrollare-la-sera/) (it)
+- [Czasowe blokowanie aplikacji na iPhonie w godzinach pracy](https://push2unlock.xboostapp.io/pl/blog/czasowe-blokowanie-aplikacji-iphone/) (pl)
+- [Blokowanie aplikacji na iPhonie: 4 sposoby, od najsłabszego do najmocniejszego](https://push2unlock.xboostapp.io/pl/blog/blokowanie-aplikacji-iphone/) (pl)
+- [Pompki, żeby odblokować aplikacje: jak działają te aplikacje na iPhone i co sprawdzić](https://push2unlock.xboostapp.io/pl/blog/pompki-zeby-odblokowac-aplikacje/) (pl)
+- [Czas przed ekranem i „Ignoruj limit”: jak przestać w to stukać](https://push2unlock.xboostapp.io/pl/blog/czas-przed-ekranem-ignoruj-limit/) (pl)
+- [Jak przestać scrollować wieczorem: ustawienie w 4 krokach](https://push2unlock.xboostapp.io/pl/blog/jak-przestac-scrollowac-wieczorem/) (pl)
+- [Блокування програм за розкладом на iPhone: як заблокувати програми в робочі години](https://push2unlock.xboostapp.io/uk/blog/blokuvannia-prohram-za-rozkladom-iphone/) (uk)
+- [Як заблокувати програми на iPhone: 4 способи від слабшого до сильнішого](https://push2unlock.xboostapp.io/uk/blog/yak-zablokuvaty-prohramy-na-iphone/) (uk)
+- [Віджимання щоб розблокувати програми: як працюють такі програми для iPhone і що перевірити](https://push2unlock.xboostapp.io/uk/blog/vidzhymannia-shchob-rozblokuvaty-prohramy/) (uk)
+- [Екранний час: ігнорувати ліміт — як більше цього не робити](https://push2unlock.xboostapp.io/uk/blog/ekrannyi-chas-ihnoruvaty-limit/) (uk)
+- [Як перестати скролити вночі: налаштування з 4 кроків](https://push2unlock.xboostapp.io/uk/blog/yak-perestaty-skrolyty-vnochi/) (uk)

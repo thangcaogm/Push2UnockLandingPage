@@ -307,3 +307,39 @@ section { padding: 80px 0; }
 
 /* real screenshots inside the device frame */
 .device .screen .shot { width: 100%; height: 100%; object-fit: cover; object-position: top center; display: block; }
+
+/* ---------- Blog ---------- */
+.post .crumbs { color: var(--fog); font-size: 14px; margin-bottom: 20px; }
+.post .crumbs a { color: var(--fog); }
+.post .crumbs a:hover { color: var(--volt); }
+.post .updated { margin-bottom: 32px; }
+.post ol { padding-left: 24px; margin-bottom: 14px; }
+.post .lead { border-left: 3px solid var(--volt); padding-left: 18px; margin-bottom: 8px; }
+.post .related, .post .sources { list-style: none; padding-left: 0; }
+.post .related li, .post .sources li { margin-bottom: 10px; }
+.post .sources a { color: #C9CFD6; text-decoration: underline; text-underline-offset: 3px; }
+.post .lang-switch { color: var(--fog); font-size: 14px; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--border); }
+.cta-box {
+  display: flex; align-items: center; gap: 18px; flex-wrap: wrap;
+  background: linear-gradient(135deg, var(--ink-card), var(--ink-raised));
+  border: 1px solid rgba(198,244,50,0.35); border-radius: var(--radius);
+  padding: 22px 24px; margin: 36px 0;
+}
+.cta-box img { border-radius: 14px; flex: none; }
+.cta-box div { flex: 1 1 260px; }
+.cta-box strong { display: block; font-size: 18px; color: var(--paper); }
+.legal .cta-box p { margin: 4px 0 0; font-size: 15px; color: var(--fog); }
+.cta-box .btn { flex: none; }
+.post-list { display: grid; gap: 16px; margin-top: 36px; }
+.post-card {
+  display: block; background: var(--ink-card); border: 1px solid var(--border);
+  border-radius: var(--radius); padding: 24px 26px;
+  transition: border-color .15s ease, transform .15s ease;
+}
+.post-card:hover { border-color: var(--volt); transform: translateY(-2px); text-decoration: none; }
+.legal .post-card h2 { font-size: 21px; margin: 0 0 8px; color: var(--paper); }
+.legal .post-card p { font-size: 15px; color: var(--fog); margin-bottom: 12px; }
+.post-card span { font-weight: 700; font-size: 14px; }
+.post-end { padding: 0 0 96px; }
+.post h2 { line-height: 1.25; }
+.post .faq { margin-top: 8px; }

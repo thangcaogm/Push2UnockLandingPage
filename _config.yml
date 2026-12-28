@@ -1,0 +1,5 @@
+# GitHub Pages builds this repo with Jekyll. Sources and tools are not part of the public site.
+exclude:
+  - content
+  - tools
+  - seo
