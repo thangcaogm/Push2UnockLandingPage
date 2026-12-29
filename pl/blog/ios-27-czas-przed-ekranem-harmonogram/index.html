@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>iOS 27 czas przed ekranem: harmonogram i limity czasowe</title>
+  <meta name="description" content="Jak ustawić Harmonogram czasu przed ekranem i Limity czasowe w iOS 27 na własnym iPhonie: okna czasowe, kategorie, kod i granice tej funkcji." />
+  <link rel="canonical" href="https://push2unlock.xboostapp.io/pl/blog/ios-27-czas-przed-ekranem-harmonogram/" />
+  <link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/ios-27-screen-time-schedule-time-allowances/" />
+  <link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/ios-27-bildschirmzeit-zeitplan-einrichten/" />
+  <link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/ios-27-temps-ecran-programme-temps-accordes/" />
+  <link rel="alternate" hreflang="es" href="https://push2unlock.xboostapp.io/es/blog/tiempo-en-pantalla-ios-27-horario-limites/" />
+  <link rel="alternate" hreflang="it" href="https://push2unlock.xboostapp.io/it/blog/tempo-di-utilizzo-ios-27-orari-limiti/" />
+  <link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/ios-27-czas-przed-ekranem-harmonogram/" />
+  <link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/ios-27-ekrannyi-chas-rozklad/" />
+  <link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/ios-27-screen-time-schedule-time-allowances/" />
+  <meta property="og:title" content="iOS 27 czas przed ekranem: harmonogram i limity czasowe" />
+  <meta property="og:description" content="Jak ustawić Harmonogram czasu przed ekranem i Limity czasowe w iOS 27 na własnym iPhonie: okna czasowe, kategorie, kod i granice tej funkcji." />
+  <meta property="og:type" content="article" />
+  <meta property="og:url" content="https://push2unlock.xboostapp.io/pl/blog/ios-27-czas-przed-ekranem-harmonogram/" />
+  <meta property="og:image" content="https://push2unlock.xboostapp.io/assets/appicon.png" />
+  <meta property="og:site_name" content="Push2Unlock" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="apple-itunes-app" content="app-id=6779601187" />
+  <link rel="icon" type="image/png" href="/assets/favicon.png" />
+  <link rel="apple-touch-icon" href="/assets/favicon.png" />
+  <link rel="stylesheet" href="/styles.css" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "iOS 27 czas przed ekranem: Harmonogram czasu przed ekranem i Limity czasowe dla siebie",
+  "description": "Jak ustawić Harmonogram czasu przed ekranem i Limity czasowe w iOS 27 na własnym iPhonie: okna czasowe, kategorie, kod i granice tej funkcji.",
+  "inLanguage": "pl",
+  "datePublished": "2026-12-29",
+  "dateModified": "2026-12-29",
+  "mainEntityOfPage": "https://push2unlock.xboostapp.io/pl/blog/ios-27-czas-przed-ekranem-harmonogram/",
+  "image": "https://push2unlock.xboostapp.io/assets/appicon.png",
+  "author": {
+    "@type": "Organization",
+    "name": "Push2Unlock",
+    "url": "https://push2unlock.xboostapp.io/",
+    "logo": "https://push2unlock.xboostapp.io/assets/appicon.png"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Push2Unlock",
+    "url": "https://push2unlock.xboostapp.io/",
+    "logo": "https://push2unlock.xboostapp.io/assets/appicon.png"
+  }
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Start",
+      "item": "https://push2unlock.xboostapp.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Blog",
+      "item": "https://push2unlock.xboostapp.io/pl/blog/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "iOS 27 czas przed ekranem: Harmonogram czasu przed ekranem i Limity czasowe dla siebie",
+      "item": "https://push2unlock.xboostapp.io/pl/blog/ios-27-czas-przed-ekranem-harmonogram/"
+    }
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Gdzie jest Czas bez urządzenia w iOS 27?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Przewodnik Apple dla iPhone'a w iOS 27 opisuje Harmonogram czasu przed ekranem tam, gdzie przewodnik dla iOS 26 opisuje Czas bez urządzenia. Otwórz Ustawienia, stuknij w Czas przed ekranem, a potem w Harmonogram czasu przed ekranem. Dzienne limity opisano pod nazwą Limity czasowe zamiast Limity aplikacji."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy mogę mieć na iPhonie więcej niż jeden harmonogram czasu przed ekranem?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Tak, w iOS 27. Przykład Apple to osobne harmonogramy na dni powszednie i na weekendy, z oknami czasowymi na pracę, obiad czy wieczór. Stuknij w Dodaj harmonogram i wybierz dni dla każdego z nich."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Czy iOS 27 jest potrzebny też na iPadzie i Macu?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Apple pisze, że do harmonogramów i limitów czasowych potrzebujesz systemu w wersji 27 lub nowszej na wszystkich swoich urządzeniach Apple. Jeśli któregoś urządzenia nie da się zaktualizować, planuj według kroków Czasu bez urządzenia i Limitów aplikacji z iOS 26 lub starszego."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Jak wyłączyć harmonogram czasu przed ekranem w iOS 27?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Otwórz Ustawienia, stuknij w Czas przed ekranem, stuknij w Harmonogram czasu przed ekranem i wyłącz Harmonogram. Jeśli ustawienia Czasu przed ekranem są zablokowane kodem, musisz go znać, żeby je zmienić."
+      }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+  <nav class="nav">
+    <div class="wrap">
+      <a href="/" class="brand"><img class="mark" src="/assets/logo.png" alt="Push2Unlock" />Push2Unlock</a>
+      <div class="nav-links">
+        <a href="/">Start</a>
+        <a href="/pl/blog/">Blog</a>
+        <a href="/help.html">Pomoc</a>
+        <a href="https://apps.apple.com/app/apple-store/id6779601187?pt=128789597&amp;ct=blog_pl_ios-27-screen-time-schedule-time&amp;mt=8" class="btn btn-sm">Pobierz aplikację</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="legal post">
+    <div class="wrap">
+      <p class="crumbs"><a href="/">Start</a> / <a href="/pl/blog/">Blog</a></p>
+
+      <h1>iOS 27 czas przed ekranem: Harmonogram czasu przed ekranem i Limity czasowe dla siebie</h1>
+
+      <p class="updated">Zaktualizowano <time datetime="2026-12-29">2026-12-29</time></p>
+
+      <p class="lead">Żeby ustawić harmonogram w iOS 27 (czas przed ekranem), otwórz Ustawienia, stuknij w Czas przed ekranem, potem w Harmonogram czasu przed ekranem i włącz Harmonogram. Stuknij w Dodaj harmonogram, wybierz dni, a następnie stuknij w Okno czasowe, żeby ustawić godziny i kategorie aplikacji dostępne w tym oknie. Limity czasowe, na tej samej stronie Czasu przed ekranem, ustalają, jak długo możesz używać każdej kategorii dziennie.</p>
+
+<p>Wiele poradników o tych dwóch ekranach pisano dla rodziców. Ten jest dla dorosłych, którzy chcą ograniczyć własny telefon.</p>
+
+<h2>Co zmieniło się między iOS 26 a iOS 27</h2>
+<p>Jeśli szukasz Czasu bez urządzenia i nie możesz go znaleźć, to dlatego. Przewodnik Apple dla iPhone'a opisuje teraz dwa nowe ekrany:</p>
+<ul>
+  <li><strong>Harmonogram czasu przed ekranem</strong> określa, <em>kiedy</em> możesz używać aplikacji. W przewodniku dla iOS 26 jest tu Czas bez urządzenia.</li>
+  <li><strong>Limity czasowe</strong> określają, <em>jak długo</em> możesz używać aplikacji każdego dnia. W przewodniku dla iOS 26 są tu Limity aplikacji.</li>
+</ul>
+<p>Większa zmiana to sposób, w jaki działają razem. Czas bez urządzenia był jednym przełącznikiem: większość aplikacji wyłączona, kilka dozwolonych. Harmonogram w iOS 27 składa się z okien czasowych, a każde okno ma własną listę dostępnych kategorii. Gry mogą być otwarte w oknie wieczornym i zamknięte w oknie pracy.</p>
+<p>Jeden warunek: Apple pisze, że potrzebujesz systemu w wersji 27 lub nowszej na <strong>wszystkich</strong> swoich urządzeniach Apple. Liczy się też stary iPad zalogowany na Twoje konto. Żeby sprawdzić iPhone'a, otwórz Ustawienia, stuknij w Ogólne, a potem w Informacje.</p>
+
+<h2>Jak ustawić harmonogram czasu przed ekranem w iOS 27</h2>
+<p>Jeśli Czas przed ekranem jest wyłączony, najpierw stuknij w Harmonogram czasu przed ekranem, a potem we Włącz Aktywność w aplikacjach i witrynach. Potem:</p>
+<ol>
+  <li>Otwórz Ustawienia i stuknij w Czas przed ekranem.</li>
+  <li>Stuknij w Harmonogram czasu przed ekranem, a potem włącz Harmonogram.</li>
+  <li>Stuknij w Dodaj harmonogram i stuknij w dni tygodnia, których ma dotyczyć.</li>
+  <li>Stuknij w Okno czasowe. Stuknij w jego nazwę, żeby ją zmienić, na przykład na „Praca”.</li>
+  <li>Stuknij w czas rozpoczęcia i czas zakończenia, żeby je zmienić.</li>
+  <li>Stuknij w kategorie Limitów czasowych, które mają być dostępne w tym oknie. Jeśli lista jest pusta, najpierw utwórz kategorie według kroków poniżej.</li>
+</ol>
+<p>Powtórz od kroku 3 dla innych dni. W dni powszednie i w weekendy zwykle potrzebne są inne okna, więc dwa harmonogramy to rozsądny początek.</p>
+
+<h2>Jak ustawić Limity czasowe</h2>
+<ol>
+  <li>Otwórz Ustawienia, stuknij w Czas przed ekranem, a potem w Limity czasowe.</li>
+  <li>Żeby dodać kategorię, stuknij w Zarządzaj kategoriami i wybierz jedną, na przykład Rozrywka, Gry lub Sieci społecznościowe.</li>
+  <li>Stuknij w kategorię i przeciągnij suwak na dzienny czas, jaki chcesz ustawić.</li>
+  <li>Żeby każde okno miało własny limit, włącz Dopasuj harmonogram Czasu przed ekranem.</li>
+</ol>
+<p>Warto znać dwie liczby. Apple pisze, że aplikacje z kategorii można uruchamiać do momentu osiągnięcia limitu czasowego dla kategorii <em>albo</em> limitu czasowego dnia. Hojny limit dla sieci społecznościowych nic nie da, jeśli łączny limit dnia jest już wykorzystany.</p>
+<p>Zanim wybierzesz liczbę, sprawdź swoją prawdziwą. W Zarządzaj kategoriami stuknij w kategorię, żeby zobaczyć średni dzienny czas używania. Limit trochę poniżej tej średniej łatwiej dotrzymać niż bohaterski.</p>
+
+<aside class="cta-box">
+        <img src="/assets/favicon.png" alt="" width="56" height="56" loading="lazy" />
+        <div>
+          <strong>Niech scrollowanie kosztuje serię pompek</strong>
+          <p>Push2Unlock blokuje wybrane aplikacje i odblokowuje je dopiero po prawdziwych pompkach, przysiadach lub brzuszkach, liczonych na urządzeniu.</p>
+        </div>
+        <a class="btn btn-sm" href="https://apps.apple.com/app/apple-store/id6779601187?pt=128789597&amp;ct=blog_pl_ios-27-screen-time-schedule-time&amp;mt=8">Pobierz z App Store</a>
+      </aside>
+
+<h2>Trzy ustawienia do sprawdzenia, zanim zaczniesz na tym polegać</h2>
+<ul>
+  <li><strong>Zawsze dozwolone.</strong> Aplikacje i osoby z tej listy pozostają dostępne bez względu na harmonogram. Dodaj te, których potrzebujesz w nagłej sytuacji. Potem sprawdź, czy nie ma tam żadnej aplikacji, która pożera czas.</li>
+  <li><strong>Na wszystkich urządzeniach.</strong> Znajdziesz to w Zarządzaj czasem przed ekranem. Gdy opcja jest włączona, Twoje limity i harmonogramy obowiązują na iPhonie, iPadzie i Macu. Gdy jest wyłączona, każde urządzenie ma własne ustawienia, a iPad na kanapie zostaje szeroko otwarty.</li>
+  <li><strong>Zablokuj ustawienia Czasu przed ekranem.</strong> Znajdziesz to w Kod i zarządzanie. Przed każdą zmianą ustawień pojawia się czterocyfrowy kod.</li>
+</ul>
+
+<h2>Gdzie kończy się harmonogram czasu przed ekranem w iOS 27</h2>
+<p>Harmonogram dobrze planuje. Gorzej radzi sobie z powstrzymaniem osoby, która ten plan stworzyła. Wyłączenie go to jeden przełącznik na tym samym ekranie, na którym go włączasz. Kod pomaga, ale jeśli sam wybierasz kod, to go znasz. Możesz poprosić zaufaną osobę, żeby ustawiła go za Ciebie.</p>
+<p>Drugie ograniczenie to kategorie. Okno otwiera albo zamyka całą grupę. Jeśli problemem są dwie aplikacje, a nie cała kategoria Sieci społecznościowe, kategoria jest narzędziem dość topornym.</p>
+<p>Jeśli już wiesz, że w leniwe popołudnie to wyłączysz, przeczytaj <a href="/pl/blog/czas-przed-ekranem-ignoruj-limit/">jak przestać stukać w Ignoruj limit</a>. Nawyk jest ten sam.</p>
+
+<h2>Gdy potrzebujesz harmonogramu, którego nie da się edytować w trakcie blokady</h2>
+<p>Push2Unlock, aplikacja, którą tworzymy, też ma harmonogramy, ale z inną ideą. Wybierasz pojedyncze aplikacje lub kategorie w selektorze Apple, dni oraz godzinę rozpoczęcia i zakończenia. Działają zakresy przez noc, na przykład od 22:00 do 6:00. Aplikacje same się wtedy blokują i odblokowują.</p>
+<p>Są dwie różnice. Po pierwsze, gdy blokada jest aktywna, stojącego za nią harmonogramu nie można edytować, wyłączyć ani usunąć. Po drugie, nadal możesz wejść, ale płacisz wysiłkiem: serią pompek, przysiadów lub brzuszków przed kamerą, domyślnie 10 powtórzeń. Skończona seria daje przerwę trwającą 15, 30, 60 lub 120 minut. Potem aplikacje blokują się znowu.</p>
+<p>Czego nie robi: nie liczy Twoich dziennych minut w kategoriach, więc nie zastępuje Limitów czasowych. Ma też Awaryjne odblokowanie, ograniczone miesięcznie, na chwile, gdy pompki nie wchodzą w grę. Push2Unlock to płatna aplikacja: roczna lub miesięczna subskrypcja albo jednorazowy zakup Lifetime. Ceny znajdziesz w naszej <a href="/#pricing">sekcji cennika</a>.</p>
+
+<h2>Ustawienia, które możesz skopiować dziś wieczorem</h2>
+<ol>
+  <li>Utwórz harmonogram na dni powszednie z dwoma oknami: „Praca” bez rozrywki, gier i sieci społecznościowych oraz „Wieczór” z kategoriami, które lubisz.</li>
+  <li>Utwórz harmonogram na weekend z jednym długim, luźnym oknem.</li>
+  <li>Ustaw jeden Limit czasowy, tylko dla najcięższej kategorii. Resztę dodaj po tygodniu.</li>
+  <li>Dla jednej lub dwóch aplikacji, które nadal wygrywają, dodaj blokadę, której otwarcie coś kosztuje.</li>
+</ol>
+<p>Gotowe godziny znajdziesz w poradnikach <a href="/pl/blog/czasowe-blokowanie-aplikacji-iphone/">blokowanie aplikacji w godzinach pracy</a> i <a href="/pl/blog/jak-przestac-scrollowac-wieczorem/">jak przestać scrollować w nocy</a>. Wszystkie opcje obok siebie zobaczysz w <a href="/pl/blog/blokowanie-aplikacji-iphone/">poradniku o blokowaniu aplikacji na iPhonie</a>.</p>
+
+      <h2>Powiązane poradniki</h2>
+<ul class="related">
+<li><a href="/pl/blog/blokowanie-aplikacji-iphone/">Blokowanie aplikacji na iPhonie: 4 sposoby, od najsłabszego do najmocniejszego</a></li>
+<li><a href="/pl/blog/czasowe-blokowanie-aplikacji-iphone/">Czasowe blokowanie aplikacji na iPhonie w godzinach pracy</a></li>
+<li><a href="/pl/blog/czas-przed-ekranem-ignoruj-limit/">Czas przed ekranem i „Ignoruj limit”: jak przestać w to stukać</a></li>
+<li><a href="/pl/blog/jak-przestac-scrollowac-wieczorem/">Jak przestać scrollować wieczorem: ustawienie w 4 krokach</a></li>
+</ul>
+
+      <h2>Źródła</h2>
+<ul class="sources">
+<li><a href="https://support.apple.com/pl-pl/guide/iphone/iphb0c7313c9/ios" rel="noopener" target="_blank">Wsparcie Apple: Ustawianie harmonogramów i limitów czasowych przy użyciu funkcji Czas przed ekranem na iPhonie (iOS 27)</a></li>
+<li><a href="https://support.apple.com/pl-pl/guide/iphone/iphbfa595995/ios" rel="noopener" target="_blank">Wsparcie Apple: Konfigurowanie na iPhonie funkcji Czas przed ekranem dla siebie (iOS 27)</a></li>
+<li><a href="https://support.apple.com/pl-pl/guide/iphone/iph272b4c4bd/27/ios/27" rel="noopener" target="_blank">Wsparcie Apple: Tworzenie, zmienianie lub usuwanie kodu funkcji Czas przed ekranem na iPhonie (iOS 27)</a></li>
+<li><a href="https://support.apple.com/pl-pl/guide/iphone/iphb0c7313c9/26/ios/26" rel="noopener" target="_blank">Wsparcie Apple: Ustawianie harmonogramów przy użyciu funkcji Czas przed ekranem na iPhonie (iOS 26)</a></li>
+</ul>
+
+      <h2>Najczęstsze pytania</h2>
+<div class="faq">
+<details><summary>Gdzie jest Czas bez urządzenia w iOS 27?</summary><div class="body"><p>Przewodnik Apple dla iPhone&#x27;a w iOS 27 opisuje Harmonogram czasu przed ekranem tam, gdzie przewodnik dla iOS 26 opisuje Czas bez urządzenia. Otwórz Ustawienia, stuknij w Czas przed ekranem, a potem w Harmonogram czasu przed ekranem. Dzienne limity opisano pod nazwą Limity czasowe zamiast Limity aplikacji.</p></div></details>
+<details><summary>Czy mogę mieć na iPhonie więcej niż jeden harmonogram czasu przed ekranem?</summary><div class="body"><p>Tak, w iOS 27. Przykład Apple to osobne harmonogramy na dni powszednie i na weekendy, z oknami czasowymi na pracę, obiad czy wieczór. Stuknij w Dodaj harmonogram i wybierz dni dla każdego z nich.</p></div></details>
+<details><summary>Czy iOS 27 jest potrzebny też na iPadzie i Macu?</summary><div class="body"><p>Apple pisze, że do harmonogramów i limitów czasowych potrzebujesz systemu w wersji 27 lub nowszej na wszystkich swoich urządzeniach Apple. Jeśli któregoś urządzenia nie da się zaktualizować, planuj według kroków Czasu bez urządzenia i Limitów aplikacji z iOS 26 lub starszego.</p></div></details>
+<details><summary>Jak wyłączyć harmonogram czasu przed ekranem w iOS 27?</summary><div class="body"><p>Otwórz Ustawienia, stuknij w Czas przed ekranem, stuknij w Harmonogram czasu przed ekranem i wyłącz Harmonogram. Jeśli ustawienia Czasu przed ekranem są zablokowane kodem, musisz go znać, żeby je zmienić.</p></div></details>
+</div>
+
+      <p class="lang-switch">Ten poradnik w innych językach: <a href="/blog/ios-27-screen-time-schedule-time-allowances/" hreflang="en">English</a> · <a href="/de/blog/ios-27-bildschirmzeit-zeitplan-einrichten/" hreflang="de">Deutsch</a> · <a href="/fr/blog/ios-27-temps-ecran-programme-temps-accordes/" hreflang="fr">Français</a> · <a href="/es/blog/tiempo-en-pantalla-ios-27-horario-limites/" hreflang="es">Español</a> · <a href="/it/blog/tempo-di-utilizzo-ios-27-orari-limiti/" hreflang="it">Italiano</a> · <a href="/uk/blog/ios-27-ekrannyi-chas-rozklad/" hreflang="uk">Українська</a></p>
+    </div>
+  </main>
+
+  <section class="post-end">
+    <div class="wrap">
+      <div class="band">
+        <h2>Chcesz zapracować na swój czas przed ekranem?</h2>
+        <p>Zablokuj aplikacje, które zjadają Twój dzień. Odblokuj je prawdziwym ruchem.</p>
+        <div class="cta-row" style="margin-top:28px;">
+          <a href="https://apps.apple.com/app/apple-store/id6779601187?pt=128789597&amp;ct=blog_pl_ios-27-screen-time-schedule-time&amp;mt=8" class="btn">Pobierz z App Store</a>
+        </div>
+        <p class="note">iPhone · iOS 17 lub nowszy</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="wrap">
+      <div>
+        <a href="/" class="brand"><img class="mark" src="/assets/logo.png" alt="Push2Unlock" />Push2Unlock</a>
+        <p>Blokuj rozpraszające aplikacje. Odblokowuj je prawdziwym ruchem. Prywatnie, na urządzeniu, bez konta.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <h4>Produkt</h4>
+          <a href="/#features">Funkcje</a>
+          <a href="/#how">Jak to działa</a>
+          <a href="/#pricing">Cennik</a>
+          <a href="/pl/blog/">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Informacje prawne</h4>
+          <a href="/privacy.html">Polityka prywatności</a>
+          <a href="/terms.html">Regulamin</a>
+        </div>
+        <div class="footer-col">
+          <h4>Wsparcie</h4>
+          <a href="/help.html">Pomoc i wsparcie</a>
+          <a href="mailto:victor@xboostapp.io">Kontakt</a>
+        </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <p class="copyright">© 2026 Xboost. Push2Unlock and all related marks are trademarks of Xboost. All rights reserved.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
