@@ -264,6 +264,9 @@ def og_cards(site, posts):
     """Share pictures the site needs: {path: {lang, title, image}}. Read by tools/og-images.py too."""
     cards = {}
     default_image = site["figures"]["pushup"]["src"]
+    # index.html is written by hand and points to this file.
+    cards["/assets/og/home.jpg"] = {
+        "lang": site["default_lang"], "title": "Do push-ups to unlock your apps", "image": default_image}
     for lang in site["languages"]:
         if any(lang in versions for versions in posts.values()):
             cards[og_path(lang, "index")] = {
