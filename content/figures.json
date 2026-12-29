@@ -1,0 +1,62 @@
+{
+  "locked": {
+    "src": "/assets/app/state-locked.webp", "width": 760, "height": 725, "shape": "card",
+    "text": {
+      "en": {"alt": "Locked card in the Push2Unlock app with the buttons Take a break and Unlock permanently", "caption": "Push2Unlock while a lock is active. Take a break starts the exercise."},
+      "de": {"alt": "Karte „Locked“ in der App Push2Unlock mit den Schaltflächen „Take a break“ und „Unlock permanently“", "caption": "Push2Unlock bei aktiver Sperre. „Take a break“ startet die Übung."},
+      "fr": {"alt": "Carte « Locked » de l'app Push2Unlock avec les boutons « Take a break » et « Unlock permanently »", "caption": "Push2Unlock pendant un blocage. « Take a break » lance l'exercice."},
+      "es": {"alt": "Tarjeta «Locked» de la app Push2Unlock con los botones «Take a break» y «Unlock permanently»", "caption": "Push2Unlock con un bloqueo activo. «Take a break» inicia el ejercicio."},
+      "it": {"alt": "Scheda «Locked» dell'app Push2Unlock con i pulsanti «Take a break» e «Unlock permanently»", "caption": "Push2Unlock con un blocco attivo. «Take a break» avvia l'esercizio."},
+      "pl": {"alt": "Karta „Locked” w aplikacji Push2Unlock z przyciskami „Take a break” i „Unlock permanently”", "caption": "Push2Unlock przy aktywnej blokadzie. „Take a break” uruchamia ćwiczenie."},
+      "uk": {"alt": "Картка «Locked» у застосунку Push2Unlock із кнопками «Take a break» і «Unlock permanently»", "caption": "Push2Unlock під час активного блокування. «Take a break» запускає вправу."}
+    }
+  },
+  "break": {
+    "src": "/assets/app/state-break.webp", "width": 760, "height": 550, "shape": "card",
+    "text": {
+      "en": {"alt": "Break countdown in Push2Unlock at 28:32 with the note Re-locks automatically", "caption": "A break counts down. At zero the apps lock again on their own."},
+      "de": {"alt": "Pausen-Countdown in Push2Unlock bei 28:32 mit dem Hinweis „Re-locks automatically“", "caption": "Die Pause läuft ab. Bei null werden die Apps automatisch wieder gesperrt."},
+      "fr": {"alt": "Compte à rebours de la pause dans Push2Unlock à 28:32 avec la mention « Re-locks automatically »", "caption": "Le temps de pause défile. À zéro, les apps se bloquent à nouveau toutes seules."},
+      "es": {"alt": "Cuenta atrás del descanso en Push2Unlock en 28:32 con el aviso «Re-locks automatically»", "caption": "El descanso va en cuenta atrás. Al llegar a cero, las apps se bloquean de nuevo solas."},
+      "it": {"alt": "Conto alla rovescia della pausa in Push2Unlock a 28:32 con la scritta «Re-locks automatically»", "caption": "Il tempo della pausa scorre. Allo zero le app si bloccano di nuovo da sole."},
+      "pl": {"alt": "Odliczanie przerwy w Push2Unlock, 28:32, z informacją „Re-locks automatically”", "caption": "Czas przerwy ucieka. Przy zerze aplikacje blokują się ponownie same."},
+      "uk": {"alt": "Зворотний відлік перерви у Push2Unlock на 28:32 з написом «Re-locks automatically»", "caption": "Час перерви спливає. На нулі застосунки знову блокуються самі."}
+    }
+  },
+  "pushup": {
+    "src": "/assets/app/workout-pushup.webp", "width": 720, "height": 1564, "shape": "phone",
+    "text": {
+      "en": {"alt": "Push2Unlock camera screen counting push-ups: body outline, joint angle and 7 of 10 reps", "caption": "The camera follows your body and counts each push-up on the iPhone."},
+      "de": {"alt": "Kamerabildschirm von Push2Unlock beim Zählen von Liegestützen: Körperlinien, Gelenkwinkel und 7 von 10 Wiederholungen", "caption": "Die Kamera verfolgt deinen Körper und zählt jeden Liegestütz auf dem iPhone."},
+      "fr": {"alt": "Écran caméra de Push2Unlock qui compte des pompes : silhouette, angle des articulations et 7 répétitions sur 10", "caption": "La caméra suit votre corps et compte chaque pompe sur l'iPhone."},
+      "es": {"alt": "Pantalla de cámara de Push2Unlock contando flexiones: silueta del cuerpo, ángulo de la articulación y 7 de 10 repeticiones", "caption": "La cámara sigue tu cuerpo y cuenta cada flexión en el iPhone."},
+      "it": {"alt": "Schermata della fotocamera di Push2Unlock che conta i piegamenti: sagoma del corpo, angolo dell'articolazione e 7 ripetizioni su 10", "caption": "La fotocamera segue il corpo e conta ogni piegamento sull'iPhone."},
+      "pl": {"alt": "Ekran kamery Push2Unlock liczący pompki: zarys ciała, kąt w stawie i 7 z 10 powtórzeń", "caption": "Kamera śledzi ruch ciała i liczy każdą pompkę na iPhonie."},
+      "uk": {"alt": "Екран камери Push2Unlock рахує віджимання: контур тіла, кут суглоба та 7 з 10 повторень", "caption": "Камера стежить за рухом тіла й рахує кожне віджимання на iPhone."}
+    }
+  },
+  "squat": {
+    "src": "/assets/app/workout-squat.webp", "width": 600, "height": 1304, "shape": "phone",
+    "text": {
+      "en": {"alt": "Push2Unlock camera screen counting squats from the side with a depth meter at 100 percent and 7 of 10 reps", "caption": "Squats count too. The meter on the right shows how deep you go."},
+      "de": {"alt": "Kamerabildschirm von Push2Unlock beim Zählen von Kniebeugen von der Seite, Tiefenanzeige bei 100 Prozent, 7 von 10 Wiederholungen", "caption": "Auch Kniebeugen zählen. Die Anzeige rechts zeigt, wie tief du gehst."},
+      "fr": {"alt": "Écran caméra de Push2Unlock qui compte des squats de profil, jauge de profondeur à 100 % et 7 répétitions sur 10", "caption": "Les squats comptent aussi. La jauge à droite montre la profondeur du mouvement."},
+      "es": {"alt": "Pantalla de cámara de Push2Unlock contando sentadillas de lado, medidor de profundidad al 100 % y 7 de 10 repeticiones", "caption": "Las sentadillas también cuentan. El medidor de la derecha muestra cuánto bajas."},
+      "it": {"alt": "Schermata della fotocamera di Push2Unlock che conta gli squat di lato, indicatore di profondità al 100% e 7 ripetizioni su 10", "caption": "Valgono anche gli squat. L'indicatore a destra mostra quanto scendi."},
+      "pl": {"alt": "Ekran kamery Push2Unlock liczący przysiady z boku, wskaźnik głębokości 100 procent i 7 z 10 powtórzeń", "caption": "Przysiady też się liczą. Wskaźnik po prawej pokazuje, jak nisko schodzisz."},
+      "uk": {"alt": "Екран камери Push2Unlock рахує присідання збоку, шкала глибини 100 відсотків і 7 з 10 повторень", "caption": "Присідання теж зараховуються. Шкала праворуч показує глибину руху."}
+    }
+  },
+  "situp": {
+    "src": "/assets/app/workout-situp.webp", "width": 600, "height": 1304, "shape": "phone",
+    "text": {
+      "en": {"alt": "Push2Unlock camera screen counting sit-ups from the side with the joint angle and 7 of 10 reps", "caption": "Sit-ups in front of the camera. The ring shows 7 of 10 reps."},
+      "de": {"alt": "Kamerabildschirm von Push2Unlock beim Zählen von Sit-ups von der Seite mit Gelenkwinkel und 7 von 10 Wiederholungen", "caption": "Sit-ups vor der Kamera. Der Ring zeigt 7 von 10 Wiederholungen."},
+      "fr": {"alt": "Écran caméra de Push2Unlock qui compte des abdos de profil avec l'angle de l'articulation et 7 répétitions sur 10", "caption": "Des abdos devant la caméra. L'anneau indique 7 répétitions sur 10."},
+      "es": {"alt": "Pantalla de cámara de Push2Unlock contando abdominales de lado con el ángulo de la articulación y 7 de 10 repeticiones", "caption": "Abdominales frente a la cámara. El anillo marca 7 de 10 repeticiones."},
+      "it": {"alt": "Schermata della fotocamera di Push2Unlock che conta i sit-up di lato con l'angolo dell'articolazione e 7 ripetizioni su 10", "caption": "Sit-up davanti alla fotocamera. L'anello indica 7 ripetizioni su 10."},
+      "pl": {"alt": "Ekran kamery Push2Unlock liczący brzuszki z boku, kąt w stawie i 7 z 10 powtórzeń", "caption": "Brzuszki przed kamerą. Pierścień pokazuje 7 z 10 powtórzeń."},
+      "uk": {"alt": "Екран камери Push2Unlock рахує скручування збоку, кут суглоба та 7 з 10 повторень", "caption": "Скручування перед камерою. Кільце показує 7 з 10 повторень."}
+    }
+  }
+}

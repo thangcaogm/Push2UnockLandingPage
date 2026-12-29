@@ -4,6 +4,8 @@
 Sources
   content/site.json                 site settings and the interface strings of every language
   content/blog/<key>/<lang>.html    one file per post per language; <key> is the English slug
+  content/figures.json              app screens for posts: file, size, alt text and caption per language
+  assets/og/<lang>/<key>.jpg        share picture per post (tools/og-images.py draws it; key "index" = blog index)
   seo/keyword-backlog.json          keyword backlog and publishing ledger (read by --status)
 
 Post file format
@@ -17,6 +19,7 @@ Post file format
   <p class="lead">Answer-first paragraph.</p>
   <h2>...</h2> ...
   <!--cta-->                                                (one mid-article call to action)
+  <!--figure:<name>-->                                      (an app screen from content/figures.json)
 
   Tokens in the body: {{post:<key>}} = that post in the same language (English when there is
   no translation), {{blog}} = blog index, {{home}} = home page, {{appstore}} = App Store link.
@@ -30,6 +33,7 @@ Usage
 """
 import argparse
 import datetime
+import hashlib
 import html
 import json
 import re
@@ -46,7 +50,9 @@ STATIC_PAGES = ["/", "/help.html", "/privacy.html", "/terms.html"]
 META_RE = re.compile(r"\A\s*<!--meta\s*(\{.*?\})\s*-->", re.S)
 TOKEN_RE = re.compile(r"\{\{(post|appstore|blog|home)(?::([a-z0-9-]+))?\}\}")
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
+FIGURE_RE = re.compile(r"<!--figure:([a-z0-9-]+)-->")
 CTA_MARK = "<!--cta-->"
+OG_MANIFEST = CONTENT / "og-manifest.json"
 
 errors = []
 warnings = []
@@ -69,6 +75,7 @@ def warn(message):
 def load_site():
     site = json.loads((CONTENT / "site.json").read_text(encoding="utf-8"))
     site["base_url"] = site["base_url"].rstrip("/")
+    site["figures"] = json.loads((CONTENT / "figures.json").read_text(encoding="utf-8"))
     return site
 
 
@@ -147,6 +154,12 @@ def validate(site, posts):
                 warn(f"{where}: no <p class=\"lead\"> answer-first paragraph")
             if post["body"].count(CTA_MARK) != 1:
                 warn(f"{where}: expected exactly one {CTA_MARK} marker")
+            figures = FIGURE_RE.findall(post["body"])
+            if not figures:
+                warn(f"{where}: no <!--figure:name--> picture")
+            for name in figures:
+                if lang not in site["figures"].get(name, {}).get("text", {}):
+                    fail(f"{where}: figure '{name}' has no {lang} text in content/figures.json")
             if re.search(r"<h1[\s>]", post["body"]):
                 fail(f"{where}: the body must not contain an <h1> (the generator writes it)")
             for item in post["faq"]:
@@ -243,6 +256,49 @@ def alternate_links(site, alternates):
     return "\n  ".join(lines)
 
 
+def og_path(lang, name):
+    return f"/assets/og/{lang}/{name}.jpg"
+
+
+def og_cards(site, posts):
+    """Share pictures the site needs: {path: {lang, title, image}}. Read by tools/og-images.py too."""
+    cards = {}
+    default_image = site["figures"]["pushup"]["src"]
+    for lang in site["languages"]:
+        if any(lang in versions for versions in posts.values()):
+            cards[og_path(lang, "index")] = {
+                "lang": lang, "title": site["languages"][lang]["strings"]["blog_h1"], "image": default_image}
+    for key, versions in posts.items():
+        for lang, post in versions.items():
+            # The first phone screen of the post, so the picture matches the article.
+            names = [n for n in FIGURE_RE.findall(post["body"]) if site["figures"].get(n, {}).get("shape") == "phone"]
+            image = site["figures"][names[0]]["src"] if names else default_image
+            cards[og_path(lang, key)] = {"lang": lang, "title": post["title"], "image": image}
+    return cards
+
+
+def card_hash(card):
+    return hashlib.sha256(json.dumps(card, ensure_ascii=False, sort_keys=True).encode("utf-8")).hexdigest()[:16]
+
+
+def check_og_images(site, posts):
+    """A missing or outdated share picture stops the build."""
+    manifest = json.loads(OG_MANIFEST.read_text(encoding="utf-8")) if OG_MANIFEST.exists() else {}
+    stale = [path for path, card in og_cards(site, posts).items()
+             if manifest.get(path) != card_hash(card) or not (ROOT / path.lstrip("/")).exists()]
+    if stale:
+        fail(f"{len(stale)} share picture(s) missing or outdated, first {stale[0]}: run python3 tools/og-images.py")
+
+
+def figure_html(site, lang, name):
+    figure = site["figures"][name]
+    text = figure["text"][lang]
+    return (f'<figure class="shot shot-{esc(figure["shape"])}">'
+            f'<img src="{esc(figure["src"])}" alt="{esc(text["alt"])}" width="{figure["width"]}" '
+            f'height="{figure["height"]}" loading="lazy" decoding="async" />'
+            f'<figcaption>{esc(text["caption"])}</figcaption></figure>')
+
+
 def cta_box(site, strings, campaign):
     return f"""<aside class="cta-box">
         <img src="/assets/favicon.png" alt="" width="56" height="56" loading="lazy" />
@@ -254,7 +310,7 @@ def cta_box(site, strings, campaign):
       </aside>"""
 
 
-def page(site, lang, *, title, description, path, alternates, main, schemas, og_type, campaign):
+def page(site, lang, *, title, description, path, alternates, main, schemas, og_type, campaign, og_image):
     strings = site["languages"][lang]["strings"]
     store = esc(appstore_url(site, campaign))
     blog = blog_path(site, lang)
@@ -272,9 +328,13 @@ def page(site, lang, *, title, description, path, alternates, main, schemas, og_
   <meta property="og:description" content="{esc(description)}" />
   <meta property="og:type" content="{og_type}" />
   <meta property="og:url" content="{esc(absolute(site, path))}" />
-  <meta property="og:image" content="{esc(absolute(site, '/assets/appicon.png'))}" />
+  <meta property="og:image" content="{esc(absolute(site, og_image))}" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="{esc(title)}" />
   <meta property="og:site_name" content="Push2Unlock" />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="robots" content="max-image-preview:large" />
   <meta name="apple-itunes-app" content="app-id={esc(site['app_id'])}" />
   <link rel="icon" type="image/png" href="/assets/favicon.png" />
   <link rel="apple-touch-icon" href="/assets/favicon.png" />
@@ -365,6 +425,7 @@ def render_post(site, posts, post):
 
     body = resolve_tokens(site, posts, post, post["body"])
     body = body.replace(CTA_MARK, cta_box(site, strings, campaign))
+    body = FIGURE_RE.sub(lambda match: figure_html(site, lang, match.group(1)), body)
 
     parts = [
         f'<p class="crumbs"><a href="/">{esc(strings["nav_home"])}</a> / '
@@ -402,7 +463,7 @@ def render_post(site, posts, post):
         {"@context": "https://schema.org", "@type": "Article", "headline": post["h1"],
          "description": post["description"], "inLanguage": site["languages"][lang]["hreflang"],
          "datePublished": post["date"], "dateModified": post["updated"],
-         "mainEntityOfPage": absolute(site, path), "image": absolute(site, "/assets/appicon.png"),
+         "mainEntityOfPage": absolute(site, path), "image": absolute(site, og_path(lang, post["key"])),
          "author": organization(site), "publisher": organization(site)},
         {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": strings["nav_home"], "item": absolute(site, "/")},
@@ -416,7 +477,7 @@ def render_post(site, posts, post):
 
     return path, page(site, lang, title=post["title"], description=post["description"], path=path,
                       alternates=alternates, main="\n\n      ".join(parts), schemas=schemas,
-                      og_type="article", campaign=campaign)
+                      og_type="article", campaign=campaign, og_image=og_path(lang, post["key"]))
 
 
 def render_index(site, posts, lang):
@@ -446,7 +507,8 @@ def render_index(site, posts, lang):
                      "name": item["h1"]} for pos, item in enumerate(listed, 1)]}}]
     return path, listed, page(site, lang, title=strings["blog_title"], description=strings["blog_description"],
                               path=path, alternates=alternates, main=main, schemas=schemas,
-                              og_type="website", campaign=campaign_token(lang, "index"))
+                              og_type="website", campaign=campaign_token(lang, "index"),
+                              og_image=og_path(lang, "index"))
 
 
 # ---------- site files ----------
@@ -530,6 +592,8 @@ def build():
     site = load_site()
     posts = load_posts(site)
     validate(site, posts)
+    if not errors:
+        check_og_images(site, posts)
     if errors:
         return report()
 
