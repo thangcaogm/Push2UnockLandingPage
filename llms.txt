@@ -11,6 +11,7 @@
 
 ## Guides
 
+- [How to Lock Apps on iPhone for a Certain Time](https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/): How to lock apps on iPhone for a certain time: for the next two hours, for the same hours every day, or after a daily limit. Steps for iOS 27 and iOS 26.
 - [How to Reduce Screen Time on iPhone: A One-Week Plan for Adults](https://push2unlock.xboostapp.io/blog/reduce-screen-time-on-iphone/): How to reduce screen time on iPhone in one week: read your own report, cut the triggers, limit two apps, and make the way past the limit cost effort.
 - [Does Focus Mode Block Apps on iPhone? What It Does and What It Leaves Open](https://push2unlock.xboostapp.io/blog/does-focus-mode-block-apps-iphone/): Focus mode on iPhone silences notifications and can hide Home Screen pages, but every app still opens. See what it does and what to use to block apps.
 - [iOS 27 Screen Time Schedule and Time Allowances: How to Set Them Up for Yourself](https://push2unlock.xboostapp.io/blog/ios-27-screen-time-schedule-time-allowances/): How to set up a Screen Time Schedule and Time Allowances on iOS 27 for your own iPhone: time windows, categories, passcode, and where the feature stops.
@@ -26,6 +27,7 @@
 - [Apps sperren am iPhone: 4 Wege, nach Stärke sortiert](https://push2unlock.xboostapp.io/de/blog/apps-sperren-iphone-4-wege/) (de)
 - [Apps im Fokus-Modus sperren: Was der Fokus auf dem iPhone kann und was offen bleibt](https://push2unlock.xboostapp.io/de/blog/apps-im-fokus-modus-sperren/) (de)
 - [iOS 27 Bildschirmzeit: Zeitplan und Nutzungszeiten für dich selbst einrichten](https://push2unlock.xboostapp.io/de/blog/ios-27-bildschirmzeit-zeitplan-einrichten/) (de)
+- [Apps für eine bestimmte Zeit sperren am iPhone](https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/) (de)
 - [Liegestütze, um Apps zu entsperren: So funktionieren diese iPhone-Apps und was du prüfen solltest](https://push2unlock.xboostapp.io/de/blog/liegestuetze-app-entsperren/) (de)
 - [Bildschirmzeit reduzieren am iPhone: Ein Wochenplan für Erwachsene](https://push2unlock.xboostapp.io/de/blog/bildschirmzeit-reduzieren-iphone/) (de)
 - [Bildschirmzeit: „Limit ignorieren“ ausschalten und nicht mehr antippen](https://push2unlock.xboostapp.io/de/blog/bildschirmzeit-limit-ignorieren-ausschalten/) (de)
@@ -34,6 +36,7 @@
 - [Bloquer une application sur iPhone : 4 méthodes, de la plus souple à la plus solide](https://push2unlock.xboostapp.io/fr/blog/bloquer-une-application-sur-iphone/) (fr)
 - [Mode concentration iPhone : bloque-t-il les applications ? Ce qu’il fait et ce qu’il laisse ouvert](https://push2unlock.xboostapp.io/fr/blog/mode-concentration-iphone-bloquer-applications/) (fr)
 - [iOS 27 temps d'écran : programme et temps accordés, mode d'emploi pour vous-même](https://push2unlock.xboostapp.io/fr/blog/ios-27-temps-ecran-programme-temps-accordes/) (fr)
+- [Comment bloquer une application sur iPhone pendant un certain temps](https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/) (fr)
 - [Application pompes pour débloquer les apps : comment ça marche et quoi vérifier](https://push2unlock.xboostapp.io/fr/blog/application-pompes-debloquer-apps/) (fr)
 - [Comment réduire le temps d’écran sur iPhone : un plan d’une semaine pour adultes](https://push2unlock.xboostapp.io/fr/blog/comment-reduire-temps-ecran-iphone/) (fr)
 - [Temps d’écran : « Ignorer la limite », comment arrêter d’y toucher](https://push2unlock.xboostapp.io/fr/blog/temps-ecran-ignorer-la-limite/) (fr)
@@ -42,6 +45,7 @@
 - [Bloquear aplicaciones en iPhone: 4 formas, de menos a más firme](https://push2unlock.xboostapp.io/es/blog/bloquear-aplicaciones-en-iphone/) (es)
 - [Modo Enfoque en iPhone: ¿bloquea apps? Lo que hace y lo que deja abierto](https://push2unlock.xboostapp.io/es/blog/modo-enfoque-iphone-bloquear-apps/) (es)
 - [Tiempo en pantalla en iOS 27: cómo configurar el horario y los límites de tiempo para ti](https://push2unlock.xboostapp.io/es/blog/tiempo-en-pantalla-ios-27-horario-limites/) (es)
+- [Cómo bloquear apps por un tiempo en el iPhone](https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/) (es)
 - [App de flexiones para desbloquear apps: cómo funcionan y qué revisar](https://push2unlock.xboostapp.io/es/blog/app-flexiones-desbloquear-apps/) (es)
 - [Cómo reducir el tiempo en pantalla en iPhone: un plan de una semana para adultos](https://push2unlock.xboostapp.io/es/blog/como-reducir-tiempo-en-pantalla-iphone/) (es)
 - [Tiempo en pantalla “Ignorar límite”: cómo dejar de tocarlo](https://push2unlock.xboostapp.io/es/blog/tiempo-en-pantalla-ignorar-limite/) (es)
@@ -50,6 +54,7 @@
 - [Bloccare app su iPhone: 4 modi, dal più debole al più forte](https://push2unlock.xboostapp.io/it/blog/bloccare-app-su-iphone-4-modi/) (it)
 - [La full immersion blocca le app su iPhone? Cosa fa e cosa lascia aperto](https://push2unlock.xboostapp.io/it/blog/full-immersion-blocca-app-iphone/) (it)
 - [Tempo di utilizzo su iOS 27: come impostare orari e limiti di tempo per te](https://push2unlock.xboostapp.io/it/blog/tempo-di-utilizzo-ios-27-orari-limiti/) (it)
+- [Come bloccare un'app per un tot di tempo su iPhone](https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/) (it)
 - [App flessioni per sbloccare le app: come funzionano e cosa controllare](https://push2unlock.xboostapp.io/it/blog/app-flessioni-per-sbloccare-le-app/) (it)
 - [Come ridurre il tempo di utilizzo del telefono iPhone: un piano di una settimana per adulti](https://push2unlock.xboostapp.io/it/blog/come-ridurre-tempo-di-utilizzo-iphone/) (it)
 - [Tempo di utilizzo e “Ignora limite”: come smettere di toccarlo](https://push2unlock.xboostapp.io/it/blog/tempo-di-utilizzo-ignora-limite/) (it)
@@ -58,6 +63,7 @@
 - [Blokowanie aplikacji na iPhonie: 4 sposoby, od najsłabszego do najmocniejszego](https://push2unlock.xboostapp.io/pl/blog/blokowanie-aplikacji-iphone/) (pl)
 - [Czy tryb skupienia blokuje aplikacje na iPhonie? Co robi, a czego nie zamyka](https://push2unlock.xboostapp.io/pl/blog/czy-tryb-skupienia-blokuje-aplikacje/) (pl)
 - [iOS 27 czas przed ekranem: Harmonogram czasu przed ekranem i Limity czasowe dla siebie](https://push2unlock.xboostapp.io/pl/blog/ios-27-czas-przed-ekranem-harmonogram/) (pl)
+- [Jak zablokować aplikacje na określony czas na iPhonie](https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/) (pl)
 - [Pompki, żeby odblokować aplikacje: jak działają te aplikacje na iPhone i co sprawdzić](https://push2unlock.xboostapp.io/pl/blog/pompki-zeby-odblokowac-aplikacje/) (pl)
 - [Jak ograniczyć czas przed ekranem na iPhonie: tygodniowy plan dla dorosłych](https://push2unlock.xboostapp.io/pl/blog/jak-ograniczyc-czas-przed-ekranem-iphone/) (pl)
 - [Czas przed ekranem i „Ignoruj limit”: jak przestać w to stukać](https://push2unlock.xboostapp.io/pl/blog/czas-przed-ekranem-ignoruj-limit/) (pl)
@@ -66,6 +72,7 @@
 - [Як заблокувати програми на iPhone: 4 способи від слабшого до сильнішого](https://push2unlock.xboostapp.io/uk/blog/yak-zablokuvaty-prohramy-na-iphone/) (uk)
 - [Чи блокує програми режим зосередження на айфоні? Що він робить і що лишає відкритим](https://push2unlock.xboostapp.io/uk/blog/rezhym-zoseredzhennia-na-aifoni/) (uk)
 - [iOS 27 Екранний час: розклад і часові квоти. Як налаштувати їх для себе](https://push2unlock.xboostapp.io/uk/blog/ios-27-ekrannyi-chas-rozklad/) (uk)
+- [Як заблокувати програму на певний час на iPhone](https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/) (uk)
 - [Віджимання щоб розблокувати програми: як працюють такі програми для iPhone і що перевірити](https://push2unlock.xboostapp.io/uk/blog/vidzhymannia-shchob-rozblokuvaty-prohramy/) (uk)
 - [Як зменшити екранний час на айфоні: тижневий план для дорослих](https://push2unlock.xboostapp.io/uk/blog/yak-zmenshyty-ekrannyi-chas-na-aifoni/) (uk)
 - [Екранний час: ігнорувати ліміт — як більше цього не робити](https://push2unlock.xboostapp.io/uk/blog/ekrannyi-chas-ihnoruvaty-limit/) (uk)

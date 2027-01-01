@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://push2unlock.xboostapp.io/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://push2unlock.xboostapp.io/de/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/"/>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://push2unlock.xboostapp.io/fr/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/"/>
@@ -50,7 +50,7 @@
   </url>
   <url>
     <loc>https://push2unlock.xboostapp.io/es/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/"/>
@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://push2unlock.xboostapp.io/it/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/"/>
@@ -74,7 +74,7 @@
   </url>
   <url>
     <loc>https://push2unlock.xboostapp.io/pl/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/"/>
@@ -86,7 +86,7 @@
   </url>
   <url>
     <loc>https://push2unlock.xboostapp.io/uk/blog/</loc>
-    <lastmod>2026-12-31</lastmod>
+    <lastmod>2027-01-01</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/"/>
@@ -431,6 +431,90 @@
     <xhtml:link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/ios-27-czas-przed-ekranem-harmonogram/"/>
     <xhtml:link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/ios-27-ekrannyi-chas-rozklad/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/ios-27-screen-time-schedule-time-allowances/"/>
+  </url>
+  <url>
+    <loc>https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+  </url>
+  <url>
+    <loc>https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+  </url>
+  <url>
+    <loc>https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+  </url>
+  <url>
+    <loc>https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+  </url>
+  <url>
+    <loc>https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+  </url>
+  <url>
+    <loc>https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+  </url>
+  <url>
+    <loc>https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://push2unlock.xboostapp.io/de/blog/apps-fuer-bestimmte-zeit-sperren-iphone/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://push2unlock.xboostapp.io/fr/blog/bloquer-application-iphone-certain-temps/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://push2unlock.xboostapp.io/es/blog/bloquear-apps-por-un-tiempo/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://push2unlock.xboostapp.io/it/blog/bloccare-app-per-un-tot-di-tempo/"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://push2unlock.xboostapp.io/pl/blog/jak-zablokowac-aplikacje-na-okreslony-czas/"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://push2unlock.xboostapp.io/uk/blog/zablokuvaty-prohramu-na-pevnyi-chas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://push2unlock.xboostapp.io/blog/lock-apps-on-iphone-for-a-certain-time/"/>
   </url>
   <url>
     <loc>https://push2unlock.xboostapp.io/de/blog/liegestuetze-app-entsperren/</loc>
